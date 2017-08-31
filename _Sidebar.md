@@ -7,7 +7,7 @@
   * [Definované technologie](https://github.com/alzatrainee/Pernicek/wiki/N%C3%A1vrh#definovan%C3%A9-technologie)
   * [Alza.Core.Identity](https://github.com/alzatrainee/Pernicek/wiki/N%C3%A1vrh#alzacoreidentity)
   * [Pernicek.Module](https://github.com/alzatrainee/Pernicek/wiki/N%C3%A1vrh#pernicekmodule)
-    + [Úvod](https://github.com/alzatrainee/Pernicek/wiki/Pernicek.Module-details)
+    + [Úvod](https://github.com/alzatrainee/eshop1/wiki/Pernicek-Module-details)
     + [User](https://github.com/alzatrainee/Pernicek/wiki/User-module)
     + [Catalog](https://github.com/alzatrainee/Pernicek/wiki/Catalog-Module)
 - [Implementace](https://github.com/alzatrainee/Pernicek/wiki/Implementace)
