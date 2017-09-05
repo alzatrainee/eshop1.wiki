@@ -10,5 +10,6 @@
     + [Úvod](https://github.com/alzatrainee/eshop1/wiki/Pernicek-Module-details)
     + [User](https://github.com/alzatrainee/Pernicek/wiki/User-module)
     + [Catalog](https://github.com/alzatrainee/Pernicek/wiki/Catalog-Module)
+    + [Search](https://github.com/alzatrainee/eshop1/wiki/Search-Module)
 - [Implementace](https://github.com/alzatrainee/Pernicek/wiki/Implementace)
   * [Search](https://github.com/alzatrainee/eshop1/wiki/Search-implementace)
