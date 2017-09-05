@@ -5,7 +5,7 @@
   * [Třívrstvá a modulární architektura](https://github.com/alzatrainee/Pernicek/wiki/Anal%C3%BDza#t%C5%99%C3%ADvrstv%C3%A1-a-modul%C3%A1rn%C3%AD-architektura)
 - [Návrh](https://github.com/alzatrainee/eshop1/wiki/N%C3%A1vrh)
   * [Definované technologie](https://github.com/alzatrainee/eshop1/wiki/N%C3%A1vrh#definovan%C3%A9-technologie)
-  * [Alza.Core.Identity](https://github.com/alzatrainee/Pernicek/wiki/N%C3%A1vrh#alzacoreidentity)
+  * [Alza.Core.Identity](https://github.com/alzatrainee/eshop1/wiki/N%C3%A1vrh#alzacoreidentity)
   * [Pernicek.Module](https://github.com/alzatrainee/eshop1/wiki/Pernicek-module)
     + [Úvod](https://github.com/alzatrainee/eshop1/wiki/Pernicek-Module-details)
     + [User](https://github.com/alzatrainee/Pernicek/wiki/User-module)
