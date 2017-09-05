@@ -10,5 +10,7 @@ Naše jediná podmínka je, že vyhledávaný výraz musí být neprázdný řet
 
 V případě úspěchu buď modul zobrazí relevantní data nebo bude uživatel přesměrován na stránku, že hledanému výrazu nevyhovuje nic.
 
+Pro lepší uživatelskou přívětivost je uživateli nabídnuty button pro další search.
+
 
 
