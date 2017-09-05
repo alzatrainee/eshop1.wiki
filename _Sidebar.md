@@ -12,5 +12,6 @@
     + [Catalog](https://github.com/alzatrainee/Pernicek/wiki/Catalog-Module)
     + [Search](https://github.com/alzatrainee/eshop1/wiki/Search-Module)
     + [Order](https://github.com/alzatrainee/eshop1/wiki/Order)
+    + [Item](https://github.com/alzatrainee/eshop1/wiki/Item)
 - [Implementace](https://github.com/alzatrainee/Pernicek/wiki/Implementace)
   * [Search](https://github.com/alzatrainee/eshop1/wiki/Search-implementace)
