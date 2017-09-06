@@ -1,0 +1,1 @@
+Modul má na starosti wishlist pro uživatele. Modul nejen přidá uživateli artikl do seznamu přání, také manipuluje s oblíbeností produktu.
