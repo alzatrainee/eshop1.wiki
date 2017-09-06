@@ -18,3 +18,4 @@
   * [Manage](https://github.com/alzatrainee/eshop1/wiki/Manage-implementace)
   * [Order](https://github.com/alzatrainee/eshop1/wiki/Order-implementace)
   * [Search](https://github.com/alzatrainee/eshop1/wiki/Search-implementace)
+  * [Wishlist](https://github.com/alzatrainee/eshop1/wiki/Wishlist-implementace)
