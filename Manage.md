@@ -1,4 +1,4 @@
-Tento modul, zvaný `Manage`, má na starosti správu uživatelských účtů.
+Tento modul, má na starosti správu uživatelských účtů.
 
 Mezi funkcionality patří:
 
