@@ -1,6 +1,6 @@
 ### Table and contents
 - [General](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#general)
-- [Withdrawwal](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#withdrawal)
+- [Withdrawal](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#withdrawal)
 - [Ordering process](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#ordering-process)
 - [Age requirements](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#age-requirements)
 - [Liability and complaints](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#liability-and-complaints)
