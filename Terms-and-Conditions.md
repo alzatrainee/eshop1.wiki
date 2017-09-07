@@ -1,3 +1,12 @@
+## Table and contents
+### [General](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#general)
+### [Withdrawwal](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#withdrawal)
+### [Ordering process](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#ordering-process)
+### [Age requirements](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#age-requirements)
+### [Liability and complaints](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#liability-and-complaints)
+### [Force Majeure](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#force-majeure)
+### [Applicable law](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#applicable-law)
+
 # General
 
 The present Terms and Conditions of Sale (**Terms and Conditions**) apply to all sales of products made to you (the **Customer**) in the countries listed here on the website www.Pernicek.com (the "Site"), operated by Pernicek s.r.o., IČ 27082440, DIČ CZ27082440, U Pergamentky 2, 112 00 Prague (Czechia), telephone number: +42012345678, company’s registration number CH-012.12.48.64 ("Pernicek"). These Terms and Conditions supersede any prior terms and conditions or any general or specific terms and conditions of the Customer. Every product order placed on the Site, presupposes the prior consultation and the acceptance by the Customer of the Terms and Conditions.
