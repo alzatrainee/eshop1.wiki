@@ -19,3 +19,4 @@
   * [Order](https://github.com/alzatrainee/eshop1/wiki/Order-implementace)
   * [Search](https://github.com/alzatrainee/eshop1/wiki/Search-implementace)
   * [Wishlist](https://github.com/alzatrainee/eshop1/wiki/Wishlist-implementace)
+- [Terms and Conditions](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions)
