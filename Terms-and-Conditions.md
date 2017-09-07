@@ -1,11 +1,11 @@
 ## Table and contents
-### [General](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#general)
-### [Withdrawwal](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#withdrawal)
-### [Ordering process](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#ordering-process)
-### [Age requirements](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#age-requirements)
-### [Liability and complaints](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#liability-and-complaints)
-### [Force Majeure](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#force-majeure)
-### [Applicable law](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#applicable-law)
+- [General](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#general)
+- [Withdrawwal](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#withdrawal)
+- [Ordering process](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#ordering-process)
+- [Age requirements](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#age-requirements)
+- [Liability and complaints](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#liability-and-complaints)
+- [Force Majeure](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#force-majeure)
+- [Applicable law](https://github.com/alzatrainee/eshop1/wiki/Terms-and-Conditions#applicable-law)
 
 # General
 
