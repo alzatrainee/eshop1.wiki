@@ -5,7 +5,7 @@ To-fix:
   * Neni button v detailech produktu
   * Produkt se po vlozeni nezobrazi v profilu uzivatele
 - filtr:
-  * Ceny nefunguji
+  * ~~Ceny nefunguji~~
 
 Doporuceni:
 
