@@ -28,12 +28,12 @@ Pernicek will reimburse or exchange any defective, damaged during the transport 
 
 The ordering process on the Site consists of following steps:
 
-    1. The Customer adds the selected products in the basket;
-1.     The Customer completes his/her personal details including name and billing address;
-1.     The Customer confirms the preferred shipping method and provides the delivery address;
-1.     The Customer confirms the payment method and completes the required payment information;
-1.     The Customer will be asked to accept the Terms and Conditions;
-1.     Before the Customer submits the order, he/she will be given the opportunity to review his/her details, the selection and check the total price of the order including the shipping charges. In case the Customer needs to correct/adapt this information, he can simply go back to the relevant section and correct the necessary information.
+1. The Customer adds the selected products in the basket;
+1. The Customer completes his/her personal details including name and billing address;
+1. The Customer confirms the preferred shipping method and provides the delivery address;
+1. The Customer confirms the payment method and completes the required payment information;
+1. The Customer will be asked to accept the Terms and Conditions;
+1. Before the Customer submits the order, he/she will be given the opportunity to review his/her details, the selection and check the total price of the order including the shipping charges. In case the Customer needs to correct/adapt this information, he can simply go back to the relevant section and correct the necessary information.
 
 
 After submitting the order, Pernicek will send the Customer an e-mail receipt confirming of the order.
