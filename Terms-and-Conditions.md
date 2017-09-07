@@ -46,11 +46,11 @@ To the maximum extent allowed under applicable law, all quotes or proposals are 
 
 The price of the products the Customer orders on the Site is the price that is displayed on the Site at the time the Customer confirms the order as mentioned in the confirmation e-mail sent to the Customer.
 
-*     For Customers within the European Union
+* For Customers within the European Union
 
-*     All prices are in Euros, inclusive of VAT and exclusive of forwarding charges.
+* All prices are in Euros, inclusive of VAT and exclusive of forwarding charges.
 
-*     For Customers outside the European Union
+* For Customers outside the European Union
 
 All prices are in Euros, VAT excluded and exclusive of forwarding charges. The Customers should be aware that they may have to pay extra charges upon reception of the parcel. For example, these extra charges could be duties taxes or other official charges payable upon importation.
 
