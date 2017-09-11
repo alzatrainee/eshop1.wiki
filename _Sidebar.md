@@ -6,7 +6,7 @@
 - [Návrh](https://github.com/alzatrainee/eshop1/wiki/N%C3%A1vrh)
   * [Definované technologie](https://github.com/alzatrainee/eshop1/wiki/N%C3%A1vrh#definovan%C3%A9-technologie)
   * [Alza.Core.Identity](https://github.com/alzatrainee/eshop1/wiki/N%C3%A1vrh#alzacoreidentity)
-  * [Module.Order]https://github.com/alzatrainee/eshop1/wiki/Module.Order
+  * [Module.Order](https://github.com/alzatrainee/eshop1/wiki/Module.Order)
   * [Pernicek.Module](https://github.com/alzatrainee/eshop1/wiki/Pernicek-module)
     + [Úvod](https://github.com/alzatrainee/eshop1/wiki/Pernicek-Module-details)
     + [Account](https://github.com/alzatrainee/eshop1/wiki/Account)
