@@ -1,1 +1,1 @@
-module
+V modulu Order se nachází informace o košíku a orderu, včetně jejich produktů.
