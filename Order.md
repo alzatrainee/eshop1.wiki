@@ -1,5 +1,7 @@
-Modul má na starosti nákupní košík.
+Modul má na starosti nákupní košík a následné provedení objednávky.
 
 Vyžadujeme, aby byl uživatel přihlášený před nákupem.
 
 Nákupní košík zobrazí souhrn zboží - produkt, barvu, velikost a cenu. Dále také celkovou cenu košíku. Můžeme z košíku artikl vymazat nebo smazat košík celý. Také můžeme pokračovat v objednávce.
+
+U objednávky si uživatel může vybrat různé druhy dopravy a platby. Může si také vybrat ze své minulé adresy, nebo napsat novou adresu, která se uloží k jeho profilu a při další objednávce si ji může vybrat z nabídky. Uživatel si může po provedení objednávky zobrazit svoji historii objednávek ve svém profilu.
