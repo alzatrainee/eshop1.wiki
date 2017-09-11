@@ -8,6 +8,7 @@
   * [Alza.Core.Identity](https://github.com/alzatrainee/eshop1/wiki/N%C3%A1vrh#alzacoreidentity)
   * [Module.Order](https://github.com/alzatrainee/eshop1/wiki/Module.Order)
   * [Alza.Module.UserProfile](https://github.com/alzatrainee/eshop1/wiki/Alza.Module.UserProfile)
+  * [Module.Business](https://github.com/alzatrainee/eshop1/wiki/Module.Business)
   * [Modules](https://github.com/alzatrainee/eshop1/wiki/Pernicek-module)
     + [Úvod](https://github.com/alzatrainee/eshop1/wiki/Pernicek-Module-details)
     + [Account](https://github.com/alzatrainee/eshop1/wiki/Account)
