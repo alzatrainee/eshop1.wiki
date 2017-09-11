@@ -1,0 +1,1 @@
+Alza.Module.UserProfile
