@@ -1,20 +1,17 @@
 Tento modul slouží k zobrazování zboží katalogu.
 
-Relevantni informace získáváme z databáze pomoci Entity Frameworku.
-
-Modul mimo katalog zobrazuje banner, kde můžou být reklamy nebo promo akce.
+Relevantní informace získáváme z databáze pomoci Entity Frameworku.
 
 Dále modul zobrazí katalog samotný s relevantními informacemi. Mezi relevantní informace patří:
 
 - název produktu
-- popis produktu
+- firmu produktu
 - cena
 - obrázek
 
 Každý produkt bude mít i několik funkcí:
 
-- možnost oblíbit si produkt
-- sdílení přes sociální sítě (Facebook, Pinterest, Twitter)
+- možnost přidat si produkt do WishListu
 - přidání zboží do nákupního košíku
 - Detaily produktu
 
@@ -22,8 +19,14 @@ Katalog má ještě možnost filtrovat zobrazované zboží podle:
 
 - ceny
 
-- druhu oblečení
+- velikosti
 
 - výrobce
 
 - barvy
+
+- oblíbenosti
+
+Filtrace podle oblíbenosti se může v průběhu fungování webu měnit, protože filtrujeme podle toho, kolikrát je daný produkt uložen u uživatelů ve WishListu.
+
+V tomto modulu také pracujeme s komentáři k produktu. Komentáře můžou přidávat pouze registrovaní uživatelé. Na komentáře je možné i odpovídat a přidávat like nebo dislike danému komentáři a to se provádí RealTime.
