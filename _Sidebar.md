@@ -9,6 +9,7 @@
   * [Module.Order](https://github.com/alzatrainee/eshop1/wiki/Module.Order)
   * [Alza.Module.UserProfile](https://github.com/alzatrainee/eshop1/wiki/Alza.Module.UserProfile)
   * [Module.Business](https://github.com/alzatrainee/eshop1/wiki/Module.Business)
+  * [Module.Business](https://github.com/alzatrainee/eshop1/wiki/Module.Catalog)
   * [Modules](https://github.com/alzatrainee/eshop1/wiki/Pernicek-module)
     + [Úvod](https://github.com/alzatrainee/eshop1/wiki/Pernicek-Module-details)
     + [Account](https://github.com/alzatrainee/eshop1/wiki/Account)
