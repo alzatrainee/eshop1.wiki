@@ -1,1 +1,1 @@
-Alza.Module.UserProfile
+Tento modul jsme převzali od zadavatele a podle svých představ přepsali. Tento modul je propojený s Alza.Core.Identity přes unikátní Id usera. Původní implemtaci royšiřujeme o jméno, přijmení a telefonní číslo.
